@@ -140,7 +140,7 @@ int main() {
     std::stringstream convertE;
 
 
-    file.open("students.txt");
+    file.open("students.csv");
     std::string line;
 
     while (std::getline(file, line)) {
